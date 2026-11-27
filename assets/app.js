@@ -403,29 +403,42 @@
     return Math.round((u2 - u1) / 86400000);
   }
 
-  // Dynamic Urgent Cutoff Banner for Goldfields 2026-11-13 (D-N / D-Day / Closed) using Brisbane todayIso
+  // Dynamic Extension & Sunset Banner (SA 2027-01-31 / WA South West & Goldfields 2027-03-27) using Brisbane todayIso
   function buildUrgentBannerText(lang, todayIso) {
     const useLang = lang === "en" ? "en" : "ko";
     const refIso = todayIso || todayBrisbaneIso();
-    const diffDays = diffIsoDays(refIso, "2026-11-13");
+    const diffSa = diffIsoDays(refIso, "2027-01-31");
+    const diffWa = diffIsoDays(refIso, "2027-03-27");
 
     if (useLang === "en") {
-      if (diffDays !== null && diffDays > 0) {
-        return `WA South West DAMA Standard Cutoff: 2026-10-30 (⛔ Post-cutoff inquiries open via dama@dardanup.wa.gov.au per 30 Oct 2026 DAR update until 2026-12-14 expiry) / Goldfields DAMA Application Cutoff: 2026-11-13 (⚠️ Closing in D-${diffDays} · Expiry: 2026-12-31 · existing approved agreements/visas not auto-cancelled; WA DAMA transition requires $79,423 CSIT & Note 1 check) / SA DAMAs extended to 2027-01-31.`;
-      }
-      if (diffDays === 0) {
-        return `WA South West DAMA Standard Cutoff: 2026-10-30 (⛔ Closed) / Goldfields DAMA Application Cutoff: 2026-11-13 (🚨 D-Day (Closes Today) · Expiry: 2026-12-31 · existing approved agreements/visas not auto-cancelled; WA DAMA transition requires $79,423 CSIT & Note 1 check) / SA DAMAs extended to 2027-01-31.`;
-      }
-      return `WA South West DAMA Standard Cutoff: 2026-10-30 (⛔ Closed) / Goldfields DAMA (2026-11-13): 13 Nov 2026 round closed · check next intake (transitioned to WA State-wide DAMA · Expiry: 2026-12-31 · existing approved agreements/visas not auto-cancelled) / SA DAMAs extended to 2027-01-31.`;
+      const saPart =
+        diffSa !== null && diffSa > 0
+          ? `SA DAMAs extended to 2027-01-31 (D-${diffSa} · new 5-year statewide DAMA under negotiation)`
+          : diffSa === 0
+            ? `SA DAMAs extension ends today (2027-01-31 · 🚨 D-Day)`
+            : `SA DAMAs 2027-01-31 extension ended · check new SA statewide DAMA status`;
+      const waPart =
+        diffWa !== null && diffWa > 0
+          ? `WA South West & Goldfields DAMAs extended to 2027-03-27 (D-${diffWa} · South West: Industry LA exclusions, WA DAMA overlap redirection & 12-month variation limit; existing agreements/visas not auto-cancelled)`
+          : diffWa === 0
+            ? `WA South West & Goldfields DAMAs expire today (2027-03-27 · 🚨 D-Day · existing agreements/visas not auto-cancelled)`
+            : `WA South West & Goldfields DAMAs expired (2027-03-27 · transitioned to WA State-wide DAMA · existing agreements/visas not auto-cancelled)`;
+      return `${waPart} / ${saPart}.`;
     }
 
-    if (diffDays !== null && diffDays > 0) {
-      return `서호주 South West DAMA 정기 마감: 2026-10-30 (⛔ 정기 마감 · 단 2026-10-30 DAR 공지상 협약 종료 2026-12-14 전 dama@dardanup.wa.gov.au 문의 시 추가 접수 가능) / Goldfields DAMA 신청 마감: 2026-11-13 (⚠️ 마감 임박 D-${diffDays} · 협약 종료: 2026-12-31 · 기존 승인 협약·비자 자동 취소 아님 / WA DAMA 전환 시 표준 CSIT $79,423 및 Note 1 확인 필수) / 남호주 SA DAMA 2027-01-31까지 연장 운영 중입니다.`;
-    }
-    if (diffDays === 0) {
-      return `서호주 South West DAMA 정기 마감: 2026-10-30 (⛔ 정기 마감) / Goldfields DAMA 신청 마감: 2026-11-13 (🚨 D-Day (오늘 마감) · 협약 종료: 2026-12-31 · 기존 승인 협약·비자 자동 취소 아님 / WA DAMA 전환 시 표준 CSIT $79,423 및 Note 1 확인 필수) / 남호주 SA DAMA 2027-01-31까지 연장 운영 중입니다.`;
-    }
-    return `서호주 South West DAMA 정기 마감: 2026-10-30 (⛔ 정기 마감) / Goldfields DAMA (2026-11-13): 2026년 11월 13일 마감 완료 · 차기 라운드 일정 확인 요망 (WA State-wide DAMA 전환 안내 · 협약 종료: 2026-12-31 · 기존 승인 협약·비자 자동 취소 아님) / 남호주 SA DAMA 2027-01-31까지 연장 운영 중입니다.`;
+    const saPartKo =
+      diffSa !== null && diffSa > 0
+        ? `남호주 SA DAMA 2027-01-31까지 연장 운영 중 (D-${diffSa} · 차기 5년 Statewide 협상 중)`
+        : diffSa === 0
+          ? `남호주 SA DAMA 연장 만료일 오늘(2027-01-31 · 🚨 D-Day)`
+          : `남호주 SA DAMA 연장 기간 종료(2027-01-31) · 차기 Statewide DAMA 시행 여부 확인 요망`;
+    const waPartKo =
+      diffWa !== null && diffWa > 0
+        ? `서호주 South West · Goldfields DAMA 2027-03-27까지 공식 연장 운영 중 (D-${diffWa} · South West는 산업별 LA 배제·WA DAMA 중복 직종 유도·12개월 내 Variation 제한 적용 · 기존 협약·비자 자동 취소 아님)`
+        : diffWa === 0
+          ? `서호주 South West · Goldfields DAMA 연장 만료일 오늘(2027-03-27 · 🚨 D-Day · 기존 협약·비자 자동 취소 아님)`
+          : `서호주 South West · Goldfields DAMA 협약 만료(2027-03-27 · WA State-wide DAMA 전환 · 기존 협약·비자 자동 취소 아님)`;
+    return `${waPartKo} / ${saPartKo}.`;
   }
 
   function evaluateIntakeStatus(d, refIsoOpt) {
