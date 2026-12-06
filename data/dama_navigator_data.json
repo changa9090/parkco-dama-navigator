@@ -1,7 +1,7 @@
 {
   "meta": {
     "generated_at": "2026-11-27T05:06:12.149677+00:00",
-    "currency_date": "2026-11-30",
+    "currency_date": "2026-12-07",
     "audit_revision": "2026-10-20-codex-errata-corrected",
     "base_csit": 79423,
     "dama_90_csit": 71481,
@@ -786,21 +786,21 @@
     "enquiry_url_en": "https://parklawyers.com.au/links/",
     "official_contact": "https://parklawyers.com.au/links/?lang=ko",
     "polling": {
-      "run_id": "poll-20261130-071506",
-      "last_polled_at": "2026-11-30T07:15:06.218404+10:00",
-      "last_polled_date": "2026-11-30",
+      "run_id": "poll-20261207-071542",
+      "last_polled_at": "2026-12-07T07:15:42.731870+10:00",
+      "last_polled_date": "2026-12-07",
       "schedule_cron_desc": "Weekly · Every Monday 07:15 AEST (Australia/Brisbane)",
-      "overall_verification_status": "live_hash_unchanged",
-      "badge_label_ko": "주간 해시 모니터 (2026-11-30 · 15/15 원문 해시 변경 미감지)",
-      "badge_label_en": "Weekly Hash Monitor (2026-11-30 · 15/15 Source Hashes Unchanged)",
+      "overall_verification_status": "changes_detected_pending_legal_review",
+      "badge_label_ko": "원문 변경 감지 (2026-12-07 · 2건 수동 검토 필요)",
+      "badge_label_en": "Source Changed (2026-12-07 · 2 Pending Review)",
       "total_targets": 15,
       "live_count": 15,
       "cache_count": 0,
       "pdf_monitored_count": 13,
       "pdf_valid_count": 13,
       "ok_targets": 15,
-      "changed_count": 0,
-      "unchanged_count": 15,
+      "changed_count": 2,
+      "unchanged_count": 13,
       "failed_count": 0,
       "salary_verification_status": "extracted_matches_79423"
     }
@@ -899,7 +899,7 @@
         "4": 38,
         "5": 6
       },
-      "last_polled_at": "2026-11-30T07:15:06.222475+10:00",
+      "last_polled_at": "2026-12-07T07:15:42.734826+10:00",
       "live_sha256": "83443218823bb00b2fcd38062ff81b1ef828455c709c4ed266781b4c5c1087cf",
       "pdf_binary_sha256": "bf9b165e18d144c73cdf2ce8e838a37bb65b0bee53df19c4ea80f8dc631cbdf9",
       "pdf_change_state": "pdf_unchanged",
@@ -974,7 +974,7 @@
         "4": 23,
         "5": 11
       },
-      "last_polled_at": "2026-11-30T07:15:06.223702+10:00",
+      "last_polled_at": "2026-12-07T07:15:42.735968+10:00",
       "live_sha256": "791e7d54133145ab9e2ebb668c7f307ce44e79ff141ca1f1ff4f00d27146dd7c",
       "pdf_binary_sha256": "ba72de81ad699168613cddfc1b756d9f5ce280b87e3a53265e6892de23ca92a8",
       "pdf_change_state": "pdf_unchanged",
@@ -1050,7 +1050,7 @@
         "4": 31,
         "5": 11
       },
-      "last_polled_at": "2026-11-30T07:15:06.223929+10:00",
+      "last_polled_at": "2026-12-07T07:15:42.736992+10:00",
       "live_sha256": "798b3431972d2df26d87b5a410bf31ceebedf6f480f2442dd98507e825012d18",
       "pdf_binary_sha256": "3dc275e0ddb14aff528f170169bf2bd8bf1900b4d89a060c6762327b619f3eb5",
       "pdf_change_state": "pdf_unchanged",
@@ -1127,7 +1127,7 @@
         "4": 58,
         "5": 24
       },
-      "last_polled_at": "2026-11-30T07:15:06.224590+10:00",
+      "last_polled_at": "2026-12-07T07:15:42.735704+10:00",
       "live_sha256": "e884bbf600265ef828b40a3f4ab13f4df4a44fb9725bbe610d3afe8410237e1c",
       "pdf_binary_sha256": "d05c035951d8030b31f144c131b54298150bce1f85a05e9387fa4a9ef19d8c6f",
       "pdf_change_state": "pdf_unchanged",
@@ -1205,7 +1205,7 @@
       },
       "sunset_status": "extended_to_2027_01_31_negotiating_statewide",
       "accepting_new_applications": true,
-      "last_polled_at": "2026-11-30T07:15:06.788132+10:00",
+      "last_polled_at": "2026-12-07T07:15:43.344145+10:00",
       "live_sha256": "04d44b77b0f498b083c6d89d729c06d4188304d033eca61d423fabe06553ca00",
       "pdf_binary_sha256": "59072374d8edb59bfab5e960878fec2913539d7701f53a5e91b3815c8944668f",
       "pdf_change_state": "pdf_unchanged",
@@ -1283,7 +1283,7 @@
       },
       "sunset_status": "extended_to_2027_01_31_negotiating_statewide",
       "accepting_new_applications": true,
-      "last_polled_at": "2026-11-30T07:15:07.008808+10:00",
+      "last_polled_at": "2026-12-07T07:15:43.414272+10:00",
       "live_sha256": "c00851ed52329358a26d5a194f3ab80554545f5f40ef07a994031b0b5e6a5169",
       "pdf_binary_sha256": "59072374d8edb59bfab5e960878fec2913539d7701f53a5e91b3815c8944668f",
       "pdf_change_state": "pdf_unchanged",
@@ -1358,7 +1358,7 @@
         "4": 29,
         "5": 5
       },
-      "last_polled_at": "2026-11-30T07:15:07.025935+10:00",
+      "last_polled_at": "2026-12-07T07:15:43.561226+10:00",
       "live_sha256": "04b7ad34a77c9e925183c379476d5f713ff570c33dfce753c37ca16f47734920",
       "pdf_binary_sha256": "c0b55210f5804140bb43dc5e43ed2137a6ac769e90757dbfcaba2757dcdd231a",
       "pdf_change_state": "pdf_unchanged",
@@ -1433,7 +1433,7 @@
         "4": 23,
         "5": 8
       },
-      "last_polled_at": "2026-11-30T07:15:07.030297+10:00",
+      "last_polled_at": "2026-12-07T07:15:44.008912+10:00",
       "live_sha256": "7442be4f77791e2119adf659c6d509e983fdddc40028cfe382add8a9c4d9648f",
       "pdf_binary_sha256": "7cb5011a959d32ce849668ee5d807cf31e58937251015c6cc31934885f69bd0e",
       "pdf_change_state": "pdf_unchanged",
@@ -1507,7 +1507,7 @@
         "4": 47,
         "5": 0
       },
-      "last_polled_at": "2026-11-30T07:15:07.741255+10:00",
+      "last_polled_at": "2026-12-07T07:15:44.383265+10:00",
       "live_sha256": "38dfab6d3c125f9d7fcba6ce8d804d27ba6d5806e5f54a3d1b1a801508d1af77",
       "pdf_binary_sha256": "f6b58bd4e3f637597aea717f55f4db1995341eb9ae56a49f9ef8ad14b0a311aa",
       "pdf_change_state": "pdf_unchanged",
@@ -1582,14 +1582,14 @@
         "4": 31,
         "5": 15
       },
-      "last_polled_at": "2026-11-30T07:15:07.874032+10:00",
-      "live_sha256": "2cb15abbe41af16be2b93cfbc78f4a1995a6d2f5bd6c507b13fdbdc7aafada5a",
+      "last_polled_at": "2026-12-07T07:15:44.475972+10:00",
+      "live_sha256": "b3e8f5c8320f211a29869a176dacc1c46166ead1d4e41a9c7e6d4db729deade0",
       "pdf_binary_sha256": "2c6eb7fb090ef1c3e13c1d28a5d169aa313aa5025c847639daade24b7dc104ac",
       "pdf_change_state": "pdf_unchanged",
-      "poll_state": "unchanged",
+      "poll_state": "changed",
       "fetch_status": "live",
       "parse_status": "parsed_ok",
-      "validation_status": "hash_unchanged_only"
+      "validation_status": "changed_requires_human_review"
     },
     {
       "order": 11,
@@ -1674,7 +1674,7 @@
       },
       "sunset_status": "extended_to_2027_03_27_open",
       "accepting_new_applications": true,
-      "last_polled_at": "2026-11-30T07:15:07.972635+10:00",
+      "last_polled_at": "2026-12-07T07:15:44.576134+10:00",
       "live_sha256": "08f084587e0d759868d6e79685a19b07845d8d8799713d86f9d394713b726a9d",
       "pdf_binary_sha256": "cd213dbcd701e579455f90cb612c4db2720a66750fefd80afdaf492701ffb38f",
       "pdf_change_state": "pdf_unchanged",
@@ -1751,14 +1751,14 @@
       },
       "sunset_status": "extended_to_2027_03_27_open_with_restrictions",
       "accepting_new_applications": true,
-      "last_polled_at": "2026-11-30T07:15:08.074664+10:00",
-      "live_sha256": "e50040653a56362d18411abd7725705a9a3be722cffe8ce749d4e296bab82e16",
+      "last_polled_at": "2026-12-07T07:15:44.626970+10:00",
+      "live_sha256": "b1524b05c687367b1b9f901d46979d131a8760e831f66e12698245ed11944406",
       "pdf_binary_sha256": "a948b3a471c525e866477e1e1b31de95862475defbab49ecee001a79a0ad2a18",
       "pdf_change_state": "pdf_unchanged",
-      "poll_state": "unchanged",
+      "poll_state": "changed",
       "fetch_status": "live",
       "parse_status": "parsed_ok",
-      "validation_status": "hash_unchanged_only"
+      "validation_status": "changed_requires_human_review"
     },
     {
       "order": 13,
@@ -1825,7 +1825,7 @@
         "4": 51,
         "5": 18
       },
-      "last_polled_at": "2026-11-30T07:15:08.566819+10:00",
+      "last_polled_at": "2026-12-07T07:15:44.839144+10:00",
       "live_sha256": "9267661a852a831062c9a39b041aaec1b96d6d35cf2b923822b5eabad6f98c7e",
       "pdf_binary_sha256": "50740dd40fe0e75e4333a83b851562c241244efc8cf15bb73183694a95028d33",
       "pdf_change_state": "pdf_unchanged",
